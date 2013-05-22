@@ -1,0 +1,1 @@
+Here, you will find a list of useful snippets/tools you might easily forget. Editor's note: This is not the place to put passwords!
