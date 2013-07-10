@@ -59,3 +59,26 @@ if ($query->have_posts()) : echo "<div class='row'>"; while ($query->have_posts(
 <?php endwhile; $i++; endif; if ($i%3!=0){ echo "</div>"; } ?>   
 ```
 Here, we are using a roundabout way of checking our iteration numbers. Specifically, we wrap the whole call in a `<div class="row">` that closes out if the final element doesn't complete our proverbial three-wide grid (which would trigger the row completion on its own). The code really explains itself.
+
+### Center a fluid image vertically
+The trick here is to put the image inside a `display:table` element, and set it to `display:table-cell`.
+```css
+section.photo.full {
+  display: table;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  overflow: hidden;
+  text-align: center;
+}
+
+section.photo.full a {
+  outline: 0;
+  display: table-cell;
+  vertical-align: middle;
+}
+
+section.photo.full img {
+  margin-top: 0;
+}
+```
