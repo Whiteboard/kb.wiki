@@ -82,3 +82,13 @@ section.photo.full img {
   margin-top: 0;
 }
 ```
+
+### Avoid Downloading Wordpress Uploads Directory with a RedirectMatch
+
+Pesky missing images annoying you on a Wordpress local install? Don't download them to your precious, tiny hard drive. Use this directive instead.
+
+```apache
+RedirectMatch example/wp-content/uploads/(.*) http://example.org/wp-content/uploads/$1
+```
+
+This assumes that you're running your site at `localhost/example`.
