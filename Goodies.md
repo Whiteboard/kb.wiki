@@ -15,6 +15,8 @@ $imgArray=wp_get_attachment_image_src($custom,'secondary-image-size');
 $url = $imgArray[0];   
 ```
 
+![](http://gifs.gifbin.com/1232905446_michael%20phelps%20victory%20reaction.gif)
+
 ### Wordpress Loop Trick: Add Class Based On Iteration Count
 ```php
 <?php   
