@@ -9,6 +9,7 @@ update wp_options set option_value = replace(option_value, 'http://olddomain.com
 
 ### Wordpress Multiple Post Thumbnails: Get Just the Image URL
 This is useful for getting the url for background-image inline.
+
 ```php
 $img = MultiPostThumbnails::get_post_thumbnail_id('post', 'secondary-image', $post->ID);   
 $imgArray=wp_get_attachment_image_src($custom,'secondary-image-size');   
