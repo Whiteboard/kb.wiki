@@ -94,3 +94,4 @@ RedirectMatch example/wp-content/uploads/(.*) http://example.org/wp-content/uplo
 ```
 
 This assumes that you're running your site at `localhost/example`.
+![](http://i.imgur.com/gfvSY.gif)
