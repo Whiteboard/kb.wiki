@@ -1,5 +1,15 @@
 Here, you will find a list of useful snippets/tools you might easily forget. **Editor's note: This is not the place to put passwords!**
 
+### Wordpress Debug trace
+This puts a trace of all of the called files in a comment. Place in the header.php of the theme files.
+```php
+ if ( current_user_can( 'administrator' ) ) {   
+  echo "<!--";   
+  print_r( debug_backtrace() );   
+  echo "-->";   
+}   
+```
+
 ### Wordpress find and replace all instances of old url
 ```sql
 update wp_posts set post_content = replace(post_content, 'http://olddomain.com','http://newdomain.com');
