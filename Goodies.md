@@ -106,3 +106,8 @@ RedirectMatch example/wp-content/uploads/(.*) http://example.org/wp-content/uplo
 
 This assumes that you're running your site at `localhost/example`.
 ![](http://i.imgur.com/gfvSY.gif)
+
+
+### Find the director for a MySQL database flat files
+Run this SQL query - 'SELECT @@datadir, @@innodb_data_home_dir'
+You can run this through the MySQL command line or PHPMyAdmin
