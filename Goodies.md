@@ -114,7 +114,7 @@ You can run this through the MySQL command line or PHPMyAdmin
 
 
 ###Loops in LESS
-```less
+```css
 @iterations : 10;
 .loopingClass (@index) when (@index > 0) {
 	&:nth-child(@{index}) a {
