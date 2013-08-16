@@ -109,11 +109,17 @@ This assumes that you're running your site at `localhost/example`.
 
 
 ### Find the director for a MySQL database flat files
-Run this SQL query - 'SELECT @@datadir, @@innodb_data_home_dir'
+Run this SQL query:
+
+```sql
+SELECT @@datadir, @@innodb_data_home_dir
+```
+
 You can run this through the MySQL command line or PHPMyAdmin
 
 
 ###Loops in LESS
+
 ```css
 @iterations : 10;
 .loopingClass (@index) when (@index > 0) {
