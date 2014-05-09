@@ -10,6 +10,12 @@ This puts a trace of all of the called files in a comment. Place in the header.p
 }   
 ```
 
+### DNSMasq Setup for OS X:
+http://passingcuriosity.com/2013/dnsmasq-dev-osx/
+
+### LAMP Setup for OS X:
+http://www.astonishdesign.com/blog/native-lamp-stack-mac-os-x
+
 ### Wordpress find and replace all instances of old url
 ```sql
 update wp_posts set post_content = replace(post_content, 'http://olddomain.com','http://newdomain.com');
