@@ -41,7 +41,7 @@ Notice the following rules related to this style declaration:
 
 - Always break declarations into the block between the brackets, even if there is only one style declaration in the block.
 - place a space between the selector and the bracket
-- use 4 spaces for indentation instead of tabs
+- use 2 spaces for indentation instead of tabs
 - Use shorthand when possible
 - When overriding previous rules (like with padding in the example), group the relevant rules together
 - Leave no space between the property and the colon, but *do* leave a space *after* the colon
