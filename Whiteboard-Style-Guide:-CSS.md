@@ -13,6 +13,8 @@ The following is a conglomeration of "best practices", as well as practices we r
 
 ### Hacks.css
 
+Sometimes, we do things of which we are not so proud. When that happens, put them in Hacks.css. The bigger that file gets, the higher it climbs on the priority list. Limit `Hacks.css` to 100 lines. (Sort of arbitrary, sure, but a limit is necessary.)
+
 ### Specificity and Selectors
 
 Rules regarding specificity and selectors:
