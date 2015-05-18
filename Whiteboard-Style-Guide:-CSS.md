@@ -11,6 +11,24 @@ The following is a conglomeration of "best practices", as well as practices we r
 
 ### File Structure
 
+When building a project, a significant amount of CSS should be shared. However, sometimes CSS is specific to a given page. (This is less often, but still necessary.)
+
+Name your files the first thing that comes to mind for future development retrieval.
+
+- Inputs? `forms.css`
+- Header nav? `header.css` or `nav.css`
+- Homepage slider? `home.css`
+- Anchor tag defaults? `elements.css`
+
+The main exceptions:
+
+- All type declarations should go in `type.css`
+- All mixins go in `mixins.(scss|less)`
+- All body-level declarations go in `body.css`
+- All reset information should go in `normalize.css`
+
+These files should be processed (linted, prefixed, concat'd, and minified) using Gulp.
+
 ### Hacks.css
 
 Sometimes, we do things of which we are not so proud. When that happens, put them in Hacks.css. The bigger that file gets, the higher it climbs on the priority list. Limit `Hacks.css` to 100 lines. (Sort of arbitrary, sure, but a limit is necessary.)
@@ -92,12 +110,13 @@ Rules:
 - Set a body font size
 - Rely on `rem` as often as possible; `1rem = body font size * 1`
 - Do NOT set font size in your primary stylesheet; instead, create a dedicated type scaffold that allows for a more natural font scaling strategy. Determine all sizes of the fonts at the beginning of the project, and re-use those sizes.
+- Utilize a font-scaling tool like [Modular Scale](https://github.com/modularscale/modularscale-sass) for all font-sizes. It should be the exception that font sizes are hard coded; only one actual font size should be determined, and all others determined by the scaling tool.
 
 Note on font size scaffolds: Using h-classes (`.h1`, `.h2`, etc) can provide a natural rhythm that is reusable across the project. Determine these font sizes up front, and reuse them throughout the process as much as possible, relying on base level styles for font-sizes.
 
 ### Resets, Boilerplates, etc.
 
-We use `normalize.css`. Boilerplate code in Launchframe is loosely based on some of Bootstrap's grid and Skeleton's base aesthetic styles.
+We use `normalize.css`. Boilerplate code in Launchframe is loosely based on some of Bootstrap's grid and Skeleton's base aesthetic styles for buttons, form inputs, etc.
 
 ### Grid information
 Grid classes are ugly, but their usefulness generally justifies their use in most cases for Whiteboard. We use the following pattern for grid classes:
@@ -117,5 +136,3 @@ Direction is applicable to the vertical margin classes only, and is one of `top`
 Count is the number to apply to the modification, typically from 1 to 16 (in a 16 column grid).
 
 All grids should be built with `@media` queries that rely on `min-width`, *not* `max-width` or a combination of the two.
-
-## Secondary: Style Guide for SCSS
