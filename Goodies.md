@@ -138,3 +138,6 @@ You can run this through the MySQL command line or PHPMyAdmin
 .loopingClass (0) {}
 .loopingClass(@iterations);
 ```
+
+### Design things
+- Awesome tool for picking good contrasting colors: http://jxnblk.com/colorable/demos/text
