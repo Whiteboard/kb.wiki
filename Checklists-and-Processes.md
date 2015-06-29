@@ -31,6 +31,15 @@ ServerName dev
 </VirtualHost>
 ```
 
+- Consider modifying your [dotfiles](https://github.com/mathiasbynens/dotfiles) to make some defaults better
+- Set up [Backblaze](https://www.backblaze.com/)
+- Install [Slack](http://slack.com)
+- Install [Chrome](https://www.google.com/chrome/)
+- Make sure Git is installed and up to date. Try `git -v`, and then check out gitscm to see if it's old.
+- Install [Postgres.app](http://postgresapp.com/)
+- Install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-command), also called the "toolbelt"
+- Install [Transmit](https://panic.com/transmit/) for SFTP, FTP, and S3 transfers
+
 _Note: Having issues with your sites directory not working? Make sure you uncomment the line that includes your user conf. It's commented out by default. `httpd-userdir.conf` - there's a line that includes the `users/*.conf` from your apache configs._
 
 ### Pair Programming Session
