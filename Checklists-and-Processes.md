@@ -8,9 +8,9 @@
 - Install [Homebrew](http://brew.sh/)
 - [Install RVM](https://rvm.io/) if you're doing anything Ruby related
 - [Setup your LAMP stack](http://coolestguidesontheplanet.com/get-apache-mysql-php-phpmyadmin-working-osx-10-10-yosemite/)
-- Get your local sites run on arbitrary .dev domains, using code like this:
+- Get your local sites run on arbitrary .dev domains, using something like this in your <username>.conf file:
 
-```
+```config
 Alias /phpmyadmin /usr/local/share/phpmyadmin
   <Directory /usr/local/share/phpmyadmin/>
     Options Indexes FollowSymLinks MultiViews
