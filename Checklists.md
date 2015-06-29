@@ -1,11 +1,18 @@
+# Checklists for Whiteboard processes
 
-## Checklists for Whiteboard processes
+**Purpose: to create a maintainable, repeatable set of processes to reduce error rates.**
 
-### Setup new computer
+### Setting up a new computer
 
-Having issues with your sites directory not working?
-Make sure you uncomment the line that includes your user conf. It's commented out by default.
-`httpd-userdir.conf` - there's a line that includes the `users/*.conf` from your apache configs.
+Note: Having issues with your sites directory not working? Make sure you uncomment the line that includes your user conf. It's commented out by default. `httpd-userdir.conf` - there's a line that includes the `users/*.conf` from your apache configs.
+
+### Pair Programming Session
+
+- To-Do
+
+### Code Review Session
+
+- To-Do
 
 ### Go-live for the first time
 
