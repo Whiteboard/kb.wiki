@@ -1,1 +1,0 @@
-- Awesome tool for picking good contrasting colors: http://jxnblk.com/colorable/demos/text
