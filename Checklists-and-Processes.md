@@ -107,10 +107,10 @@ This meeting occurs between 50% and 75% of design phase. The following things sh
 
 *This meeting occurs at the 50% or later mark during development.)
 
-- Basic check-in
-- Determine if type structure is adequate
-- ... to-do
-
+- Identify if content structure is still intact
+- Confirm all deliverables, one page at a time
+- Answer all final questions and concerns related to specific modules before development begins
+- Discuss any mobile outliers
 
 ### D+D Mid-dev Informal Meetings
 
