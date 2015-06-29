@@ -39,6 +39,8 @@ ServerName dev
 - Install [Postgres.app](http://postgresapp.com/)
 - Install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-command), also called the "toolbelt"
 - Install [Transmit](https://panic.com/transmit/) for SFTP, FTP, and S3 transfers
+- Install [NodeJS](https://nodejs.org/), which comes with NPM.
+- [Generate a keypair and add it to GitHub](https://help.github.com/articles/generating-ssh-keys/).
 
 _Note: Having issues with your sites directory not working? Make sure you uncomment the line that includes your user conf. It's commented out by default. `httpd-userdir.conf` - there's a line that includes the `users/*.conf` from your apache configs._
 
