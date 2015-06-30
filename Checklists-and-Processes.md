@@ -59,10 +59,21 @@ _Moral of the story: Pairing can be good, but let's keep it under control. It's 
 ### Code Review Session
 
 - Code review, especially for more junior developers, should be done on a semi-regular basis.
+- The review should be planned ~two days in advance, and should be limited in scope to keep the review between 30m and 1h.
+- Code review should also be a time for developers to take notes about necessary/must-do refactorings, as well as "would like to" refactorings.
+- Check this out for how to make this an effective thing: https://github.com/thoughtbot/guides/tree/master/code-review
 
 ### Go-live for the first time: WordPress, WP Engine
 
-- To-do
+1. Ensure that all assets are minified using the gulp script, and that all console.log lines are removed.
+2. If staging has already been set up on WP Engine, skip forward.
+3. Add the `wp-content` and `wp-content/themes` directory to the git repository. This is the only folder necessary to launch on WP Engine (do NOT add Wordpress to your git repo).
+4. Make sure your public key has been added to the project on WP Engine
+5. Add the production server as a remote; wait for 10-15 minutes after adding your public key to WP Engine to push.
+6. Ensure that you've included the minified assets in the header/footer (via functions.php) before pushing live
+7. `git push staging master`
+
+_Note that we have the highest tier of service from WP Engine. If ANYTHING goes wrong, chat with customer support; we pay for this, so it is much better to lean on their support than to ask another dev on our team. If their support can't or won't help, or is taking too long, *then* you should ask someone on our team to take a look._
 
 ### Go-live for the first time: Rails, Heroku
 
