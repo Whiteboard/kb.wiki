@@ -132,3 +132,11 @@ This meeting occurs between 50% and 75% of design phase. The following things sh
 - To-do
 
 ### Style Guide
+_This is a good baseline; sometimes there is a need for components beyond the purview of this list, but sometimes you won't need to build out how a form would look & work. When in doubt, ask around._
+
+- Type baseline (Weights/families)
+- H1-H6 (Size, leading, tracking, & appropriate padding.)
+- Body Copy (Size, leading, tracking (if any), italic, bold & underline treatment)
+- Link style (Static/hovered/clicked)
+- Button style (Static/hovered/clicked)
+- Form (Input field, placeholder text, password field, drop-down list, text field, submit/cancel buttons, and respective inactive/valid/hover/click states for each.)
