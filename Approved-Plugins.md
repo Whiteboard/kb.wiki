@@ -8,7 +8,8 @@ This list is not yet comprehensive. We want to make it that way.
 - Carousel, touch-enabled: [Slick](http://kenwheeler.github.io/slick/)
 - BigVideo
 - FullCalendar
-- MediaElement.js ?
+- Supported, flexible HTML5 audio/video player: [MediaElement.js](http://mediaelementjs.com/)
+- Google map styling: [Snazzy Maps](https://snazzymaps.com/)
 
 ### WordPress
 
