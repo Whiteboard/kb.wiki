@@ -85,6 +85,7 @@ _Note that we have the highest tier of service from WP Engine. If ANYTHING goes 
 
 ### WordPress new project initiation
 
+- Username/password is the DEFAULT username/password for whiteboard
 - Remove .git folder from Launchframe repository (if cloning)
 
 ### Static new project initiation
