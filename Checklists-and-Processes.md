@@ -85,7 +85,7 @@ _Note that we have the highest tier of service from WP Engine. If ANYTHING goes 
 
 ### WordPress new project initiation
 
-- To-do
+- Remove .git folder from Launchframe repository (if cloning)
 
 ### Static new project initiation
 
@@ -93,7 +93,7 @@ _Note that we have the highest tier of service from WP Engine. If ANYTHING goes 
 
 ### Rails new project initiation
 
-- To-do
+- Set up testing
 
 ### D+D Pre-Handoff Meeting Checklist
 
