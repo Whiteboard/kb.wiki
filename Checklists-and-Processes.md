@@ -75,6 +75,10 @@ _Moral of the story: Pairing can be good, but let's keep it under control. It's 
 
 _Note that we have the highest tier of service from WP Engine. If ANYTHING goes wrong, chat with customer support; we pay for this, so it is much better to lean on their support than to ask another dev on our team. If their support can't or won't help, or is taking too long, *then* you should ask someone on our team to take a look._
 
+### Any kind of potential overhaul/extensive feature
+- Create a new branch to work from (allows small fixes to still be manageable immediately)
+
+
 ### Go-live for the first time: Rails, Heroku
 
 - To-do
