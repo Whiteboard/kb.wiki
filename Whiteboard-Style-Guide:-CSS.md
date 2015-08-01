@@ -92,9 +92,9 @@ We follow this structure:
 
 Notice a few important pieces of the above scenario:
 
-- We utilize the BEM inspired `module-subpiece--modifier` pattern to "extend objects", conceptually
+- We utilize the BEM inspired `module__subpiece--modifier` pattern to "extend objects", conceptually speaking
 - It's okay to have a class name without a dash
-- It's okay to add multiple classes to a given element
+- It's okay to add multiple classes to a given element, as long as those classes are easily understood
 
 Furthermore, the above example also includes a few special class-naming structures. Classes starting with `js-` should never be referenced in the stylesheets (these are intended to be used only as hooks for JavaScript functionality). Classes starting with a `u-` (for "utility") should always be top-level classes, and should modify a specific, narrow set of style declarations.
 
