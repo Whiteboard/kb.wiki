@@ -118,8 +118,8 @@ Note on font size scaffolds: Using h-classes (`.h1`, `.h2`, etc) can provide a n
 
 We use `normalize.css`. Boilerplate code in Launchframe is loosely based on some of Bootstrap's grid and Skeleton's base aesthetic styles for buttons, form inputs, etc.
 
-### Grid information
-Grid classes are ugly, but their usefulness generally justifies their use in most cases for Whiteboard. We use the following pattern for grid classes:
+### Grid class information
+Grid classes are kind of ugly, but their usefulness generally justifies their use in most cases for Whiteboard. We use the following pattern for grid classes:
 
 `modifier-breakpoint[-direction]-count`
 
@@ -131,8 +131,10 @@ Where modifier is one of:
 
 Breakpoint is one of `xs`, `sm`, `md`, `lg`, or `xl`, each breakpoints defined in the grid itself.
 
-Direction is applicable to the vertical margin classes only, and is one of `top` or `bottom`.
+Direction is applicable to the vertical margin and padding classes only, and is one of `top` or `bottom`.
 
 Count is the number to apply to the modification, typically from 1 to 16 (in a 16 column grid).
 
-All grids should be built with `@media` queries that rely on `min-width`, *not* `max-width` or a combination of the two.
+### Media Queries
+
+All `@media` queries, at all points, should be of a singular bottom-up dimension. `@media only screen and (min-width: $some-variable)` is the format we prefer. The driving philosophy is that all responsive work should be based on the concept of progressive enhancement; as the screen gets larger (or the device becomes more capable), progressively add detail. Thus, developing for non-media-query-enabled devices is analogous to developing "mobile first". If you find yourself needing to do a "max-width" breakpoint, it is likely that the problem has not yet been solved properly, and the code needs to be restructured or re-thought. Common examples include duplicating HTML for navigation, hiding elements at a given maximum point, or re-ordering items on a page by duplicating content blocks. Each of these practices are poor and result in markup that is both non-standard and difficult to manage in the long term.
