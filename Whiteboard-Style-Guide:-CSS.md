@@ -81,9 +81,9 @@ In general, classes should be named semantically in relation to the content they
 
 Whiteboarders always name classes with lower-case only, opting for dashes as separators between words.
 
-We follow this structure:
+Here's an example structure:
 
-```
+```html
 <div class="slider">
     <div class="slider-wrap js-initialized">
         <div class="slider-slide slider-slide--active">
@@ -98,6 +98,22 @@ We follow this structure:
 </div>
 ```
 
+Here's another example structure:
+
+```html
+<div class="slider">
+    <div class="slider__wrap js-initialized">
+        <div class="slider__slide slider__slide--active">
+            <div class="slide__image full-bg"></div>
+            <div class="slide__title u-upcase"></div>
+        </div>
+        <div class="slider-slide">
+            <div class="slide__image full-bg"></div>
+            <div class="slide__image__title u-upcase"></div>
+        </div>
+    </div>
+</div>
+```
 Notice a few important pieces of the above scenario:
 
 - We utilize the BEM inspired `module__subpiece--modifier` pattern to "extend objects", conceptually speaking
