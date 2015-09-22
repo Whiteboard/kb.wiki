@@ -9,6 +9,14 @@ This style guide serves as a foundation for understanding how Whiteboard writes 
 
 The following is a conglomeration of "best practices", as well as practices we retain. It is necessarily intertwined with some of our HTML style guide and usage.
 
+### Overall flow
+
+Whiteboard exclusively uses [SCSS](http://sass-lang.com/) syntax compiled by [libsass](http://sass-lang.com/libsass).
+
+Compilation is typically triggered by Gulp JS and executed through Node JS bindings.
+
+Various tools are used in the intermediate steps of compilation, including (but not necessarily limited to) Autoprefixer, linters, and compressors.
+
 ### File Structure
 
 When building a project, a significant amount of CSS should be shared. However, sometimes CSS is specific to a given page. (This is less often, but still necessary.)
