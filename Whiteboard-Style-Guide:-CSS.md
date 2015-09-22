@@ -17,6 +17,15 @@ Compilation is typically triggered by Gulp JS and executed through Node JS bindi
 
 Various tools are used in the intermediate steps of compilation, including (but not necessarily limited to) Autoprefixer, linters, and compressors.
 
+#### 1. Start with type styles and variables
+#### 2. Next, modify the grid
+#### 3. Responsive type/spacing sizes
+#### 4. Survey the project for "modular" elements
+#### 5. Homepage-specific work
+#### 6. Primary pages
+#### 7. Secondary pages, auxiliary pages
+#### 8. Enhancement (breakpoints and device capabilities)
+
 ### File Structure
 
 When building a project, a significant amount of CSS should be shared. However, sometimes CSS is specific to a given page. (This is less often, but still necessary.)
