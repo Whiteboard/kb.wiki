@@ -50,6 +50,14 @@ These files should be processed (linted, prefixed, concat'd, and minified) using
 
 Sometimes, we do things of which we are not so proud. When that happens, put them in Hacks.css. The bigger that file gets, the higher it climbs on the priority list. Limit `Hacks.css` to 100 lines. (Sort of arbitrary, sure, but a limit is necessary.)
 
+- Note that the `hacks.css` file will not be linted.
+- Examples of things that would go in `hacks.css`:
+  - ALL `!important` rules
+  - Any nesting deeper than 4 levels
+  - Any browser-specific hacks (these are older now, but they may happen again in the future)
+  - Anything else that might break the linter, but that is necessary for the moment
+
+
 ### Specificity and Selectors
 
 Rules regarding specificity and selectors:
