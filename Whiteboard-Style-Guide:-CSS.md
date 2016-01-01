@@ -204,7 +204,7 @@ If you find yourself needing to do a "max-width" breakpoint, it is likely that t
 All media queries should be placed after the non-media-query rule declarations. No media queries should have elements nested inside of them. All nesting of elements should appear *after* all media queries.
 
 Correct:
-```
+```scss
 header {
   @media only screen and (min-width: $screen-md-min){
     background: black;
@@ -219,7 +219,7 @@ header {
 ```
 
 Incorrect:
-```
+```scss
 header {
   @media only screen and (min-width: $screen-md-min){
     background: black;
