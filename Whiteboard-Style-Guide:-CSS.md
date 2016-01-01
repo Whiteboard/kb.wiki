@@ -195,4 +195,40 @@ Count is the number to apply to the modification, typically from 1 to 16 (in a 1
 
 ### Media Queries
 
-All `@media` queries, at all points, should be of a singular bottom-up dimension. `@media only screen and (min-width: $some-variable)` is the format we prefer. The driving philosophy is that all responsive work should be based on the concept of progressive enhancement; as the screen gets larger (or the device becomes more capable), progressively add detail. Thus, developing for non-media-query-enabled devices is analogous to developing "mobile first". If you find yourself needing to do a "max-width" breakpoint, it is likely that the problem has not yet been solved properly, and the code needs to be restructured or re-thought. Common examples include duplicating HTML for navigation, hiding elements at a given maximum point, or re-ordering items on a page by duplicating content blocks. Each of these practices are poor and result in markup that is both non-standard and difficult to manage in the long term.
+All `@media` queries, at all points, should be of a singular bottom-up dimension. `@media only screen and (min-width: $some-variable)` is the format we prefer. The driving philosophy is that all responsive work should be based on the concept of progressive enhancement; as the screen gets larger (or the device becomes more capable), progressively add detail. Thus, developing for non-media-query-enabled devices is analogous to developing "mobile first".
+
+If you find yourself needing to do a "max-width" breakpoint, it is likely that the problem has not yet been solved properly, and the code needs to be restructured or re-thought. Common examples include duplicating HTML for navigation, hiding elements at a given maximum point, or re-ordering items on a page by duplicating content blocks. Each of these practices are poor and result in markup that is both non-standard and difficult to manage in the long term. If you still are determined to add the `max-width` rule, do so only in the `Hacks.css` file. The linter will bark at you otherwise.
+
+#### A Note About Query Placement
+
+All media queries should be placed after the non-media-query rule declarations. No media queries should have elements nested inside of them. All nesting of elements should appear *after* all media queries.
+
+Correct:
+```
+header {
+  @media only screen and (min-width: $screen-md-min){
+    background: black;
+  }
+  nav {
+    font-size: 23px;
+    @media only screen and (min-width: $screen-md-min){
+      background: orange;
+    }
+  }
+}
+```
+
+Incorrect:
+```
+header {
+  @media only screen and (min-width: $screen-md-min){
+    background: black;
+    nav {
+      background: orange;
+    }
+  }
+  nav {
+    font-size: 23px;
+  }
+}
+```
