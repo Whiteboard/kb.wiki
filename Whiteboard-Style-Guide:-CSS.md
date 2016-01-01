@@ -166,7 +166,7 @@ Note on font size scaffolds: Using h-classes (`.h1`, `.h2`, etc) can provide a n
 
 ### Resets, Boilerplates, etc.
 
-We use `normalize.css`. Boilerplate code in Launchframe is loosely based on some of Bootstrap's grid and Skeleton's base aesthetic styles for buttons, form inputs, etc.
+We use `normalize.css`. Boilerplate code in Launchframe is built on the newest version of Bootstrap.
 
 ### Grid class information
 Grid classes are kind of ugly, but their usefulness generally justifies their use in most cases for Whiteboard. We use the following pattern for grid classes:
