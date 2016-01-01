@@ -67,10 +67,10 @@ When declaring a basic style, always use the format below:
 
 ```css
 .my-selector {
-    margin: 12px auto;
-    padding: 6px;
-    padding-left: 10px;
-    transition: all 0.4s;
+  margin: 12px auto;
+  padding: 6px;
+  padding-left: 10px;
+  transition: all 0.4s;
 }
 ```
 
