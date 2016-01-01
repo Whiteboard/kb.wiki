@@ -28,19 +28,19 @@ Various tools are used in the intermediate steps of compilation, including (but 
 
 ### File Structure
 
-When building a project, a significant amount of CSS should be shared. However, sometimes CSS is specific to a given page. (This is less often, but still necessary.)
+When building a project, a significant amount of CSS should be shared. However, sometimes CSS is specific to a given page. (This is less often, but still necessary.) When using multiple CSS files, break them down by component instead of page. Pages can be rearranged and components moved, and reusability is highly valued for all projects.
 
 Name your files the first thing that comes to mind for future development retrieval.
 
 - Inputs? `forms.css`
 - Header nav? `header.css` or `nav.css`
 - Homepage slider? `home.css`
-- Anchor tag defaults? `elements.css`
+- Anchor tag defaults? `elements.css` or `defaults.css`
 
 The main exceptions:
 
 - All type declarations should go in `type.css`
-- All mixins go in `mixins.(scss|less)`
+- All utilities, mixins, etc go in `wb-mixins.scss`
 - All body-level declarations go in `body.css`
 - All reset information should go in `normalize.css`
 
