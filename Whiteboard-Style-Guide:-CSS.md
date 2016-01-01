@@ -57,8 +57,8 @@ Rules regarding specificity and selectors:
 - Selector chains should not be nested more than 4 selectors deep. The only exception to this rule is `:before` and `:after` elements, which are technically nested 5 elements deep, including their attached parent.
 - When possible, choose direct child selectors (`>`)
 - Never use `!important`
-- Prefer classes over any other type of selector
-- Avoid base level element styling; exceptions *might* include styling anchor (`<a>`) elements or list elements (`ul`, `ol`), but avoid if possible.
+- Prefer classes over any other type of selector; Consider using attributes as an alternative if the project warrants this decision
+- Avoid base level element styling; exceptions *might* include styling anchor (`<a>`) elements or list elements (`ul`, `ol`), but avoid if possible by using utility classes and modular classes.
 - 
 
 ### Declaration block styling
@@ -128,8 +128,25 @@ Notice a few important pieces of the above scenario:
 - We utilize the BEM inspired `module__subpiece--modifier` pattern to "extend objects", conceptually speaking
 - It's okay to have a class name without a dash
 - It's okay to add multiple classes to a given element, as long as those classes are easily understood
+- Avoid adding more than 5 or 6 classes to an element, as this becomes difficult to reason about when looking at the markup at a glance.
 
 Furthermore, the above example also includes a few special class-naming structures. Classes starting with `js-` should never be referenced in the stylesheets (these are intended to be used only as hooks for JavaScript functionality). Classes starting with a `u-` (for "utility") should always be top-level classes, and should modify a specific, narrow set of style declarations.
+
+Avoid creating a large number of utility modifiers, as this results in unnecessarily long strings of classes on elements. If possible, create JavaScript triggers that are in line with the name of the function they provide.
+
+Instead of creating a large number of utility classes, opt for extending ghost utility classes in SCSS for a module-oriented style:
+
+```
+%u-primary-text {
+  color: $brand-primary;
+}
+//...
+.hero-heading {
+  @extend %u-primary-text;
+}
+```
+
+Be careful when using `extend`, however, and always prefer silent classes when using `@extend`. The algorithm for `@extend` doesn't always output the expected CSS, so in scenarios where the selection nesting is deep, avoid extend; one or two levels deep is typically the best place to use `@extend`.
 
 If a particular module seems to be getting to detailed in its class naming structure, it should be separated into smaller modules. Smaller, in general, is better when it comes to object modeling, and this is no different in conceptual object modeling in CSS. This naturally presents some hierarchical challenges, most of which may be overcome by relying on classes for styling to avoid specificity issues.
 
