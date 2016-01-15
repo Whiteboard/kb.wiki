@@ -1,6 +1,34 @@
 # Whiteboard-Rails-Style-Guide
 Standard rules (suggestions) for Rails code at Whiteboard
 
+## Ruby
+
+##### Methods
+
+- Methods should be 5 lines long or less
+- Method names should be clear, in english, what the method is doing
+  - `get_inv_cdt_lmt` should be `get_invoice_credit_limit`
+- Methods should be separate by a single blank line
+```ruby
+# BAD
+def method_one
+  # stuff
+end
+def method_two
+  # stuff
+end
+
+# GOOD
+def method_one
+  # stuff
+end
+
+def method_two
+  # stuff
+end
+```
+- Private methods under the `private` keyword can EITHER be indented or inline with public methods, just be consistent within your classes
+
 ## Models
 
 ###### Model File Structure
@@ -43,6 +71,8 @@ class PostsController < ApplicationController
   # REST actions ... index, show, create etc
 
   # Non REST actions ... any custom controller methods / actions
+  # ^^ Think hard about this, lots of times a new controller is warranted for
+  #    non REST actions.
 
 private
 
@@ -59,3 +89,6 @@ private
 
 end
 ```
+##### Before/After/Around Filters
+
+Before filters and others are great for Authentication ( `authenticate_user!` ) or Authorization ( `current_user.admin?` ). Filters should not be used to set instance variables, and especially should not depend on other filters.
