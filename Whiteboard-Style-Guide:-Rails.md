@@ -12,19 +12,19 @@ Standard rules (suggestions) for Rails code at Whiteboard
 ```ruby
 # BAD
 def method_one
-  # stuff
+  # ...
 end
 def method_two
-  # stuff
+  # ...
 end
 
 # GOOD
 def method_one
-  # stuff
+  # ...
 end
 
 def method_two
-  # stuff
+  # ...
 end
 ```
 - Private methods under the `private` keyword can EITHER be indented or inline with public methods, just be consistent within your classes
