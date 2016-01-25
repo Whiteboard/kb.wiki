@@ -29,6 +29,12 @@ end
 ```
 - Private methods under the `private` keyword can EITHER be indented or inline with public methods, just be consistent within your classes
 
+##### iVars (Instance Variables)
+
+Something to ponder ...
+
+![iVars](https://s3.amazonaws.com/f.cl.ly/items/3w0C3m0u1X2s3h1T1r1L/Image%202016-01-25%20at%203.08.29%20PM.png?v=afc58c49)
+
 ## Models
 
 ###### Model File Structure
