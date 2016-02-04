@@ -98,3 +98,13 @@ end
 ##### Before/After/Around Filters
 
 Before filters and others are great for Authentication ( `authenticate_user!` ) or Authorization ( `current_user.admin?` ). Filters should not be used to set instance variables, and especially should not depend on other filters.
+
+## Javascript in Rails Projects
+
+##### External Libraries
+
+![Rails Vendor Assets](https://s3.amazonaws.com/f.cl.ly/items/3Q1e3p1u333e2U2Z1w3j/Image%202016-02-04%20at%208.08.50%20AM.png?v=9b54b81f)
+
+If you need to include an external js library such as `d3.js` in your Rails project, and it does not come as a gem, put the minified library file in `vender/assets/javascripts/` and within the sprokets directives at the top of your `application.js` file, before `//=require_tree .`, add `//= require d3`. This will import the external library file BEFORE any of your other javascript files within `app/assets`.
+
+This has the added benefit of keeping your `app/assets/javascripts/` clean with ONLY application specific javascript, AND within your application javascript you do not have to worry about whether on not a file has been loaded before you need it.
