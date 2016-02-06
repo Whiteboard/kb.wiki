@@ -8,6 +8,7 @@ Standard rules (suggestions) for Rails code at Whiteboard
 - Methods should be 5 lines long or less
 - Method names should be clear, in english, what the method is doing
   - `get_inv_cdt_lmt` should be `get_invoice_credit_limit`
+- If a method is checking for a truethy of falsey value, the method should end in a question mark, i.e. `is_an_admin?` `group_is_active?` 
 - Methods should be separate by a single blank line
 ```ruby
 # BAD
