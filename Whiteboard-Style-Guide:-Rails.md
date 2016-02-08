@@ -65,6 +65,16 @@ end
   
 ```
 
+###### Model Validations
+
+Immediately after a model is created, validations on the attributes/fields should be immediately analyzed and added per the needs of the data.
+
+*ALWAYS ERR ON THE SIDE OF TOO STRICT THAN TOO LOOSE* - For example, if an `Event` model never makes since without a `start_time` value, do not let the record be saved without that value. It is always easier to loosen the validation requirements later, than try and tighten the requirements on the data that is already there.
+
+This also has an added benefit in your views, where if it never makes sense for an Event's `start_time` to be `nil` then you will never have to worry about calling additional methods on `start_time` such as `strftime`. If you are not strict with your validations at the beginning, and `nil` values accidentally get added to your database, then you will have to liter your views with `.nil?` or `.present?` or `.try()` in order to check if the `start_time` is there before calling additional methods, ultimately affecting the quality and changeability of the code.
+
+It is helpful, and highly encouraged, to also add database-level constraints where it makes sense. Candidates for database-level constraints are items such as: `length`, `null: false` and `uniq: true`. If a uniqueness validation is needed on a field/attribute **ALWAYS** add a unique index on the database to protect against race conditions within your app instances. See "Concurrency and Integrity" section of http://api.rubyonrails.org/classes/ActiveRecord/Validations/ClassMethods.html#method-i-validates_uniqueness_of
+
 ## Controllers
 
 ###### Controller File Structure
