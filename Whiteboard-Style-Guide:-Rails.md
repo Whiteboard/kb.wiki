@@ -109,3 +109,14 @@ Before filters and others are great for Authentication ( `authenticate_user!` ) 
 If you need to include an external js library such as `d3.js` in your Rails project, and it does not come as a gem, put the minified library file in `vender/assets/javascripts/` and within the sprokets directives at the top of your `application.js` file, before `//=require_tree .`, add `//= require d3`. This will import the external library file BEFORE any of your other javascript files within `app/assets`.
 
 This has the added benefit of keeping your `app/assets/javascripts/` clean with ONLY application specific javascript, AND within your application javascript you do not have to worry about whether on not a file has been loaded before you need it.
+
+## CSS in Rails Projects
+
+- Always use `.scss` in the asset pipeline
+- Remove sprockets` *= require_tree . ` line. Instead import the `scss` files through `@import`. This importantly allows us to share variables between files.
+- Consider splitting files up into two directories - `pages/` and `components/`. Place common components into the components directory and page specific style into the pages directory.
+  - Your `@import` statements would then look like ... `@import "components/*";` etc.
+
+##### External Libraries
+
+If external css files are required, use convention similar to javascript external library rules above.
