@@ -13,7 +13,7 @@ This puts a trace of all of the called files in a comment. Place in the header.p
 ### DNSMasq Setup for OS X:
 
 - http://passingcuriosity.com/2013/dnsmasq-dev-osx/
-- https://mallinson.ca/osx-web-development/ (2014)
+- https://mallinson.ca/osx-web-development/ (2014) (Note: this was updated in Jan. 2016 as well)
 
 ### LAMP Setup for OS X:
 http://www.astonishdesign.com/blog/native-lamp-stack-mac-os-x
