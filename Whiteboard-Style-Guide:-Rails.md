@@ -75,6 +75,10 @@ This also has an added benefit in your views, where if it never makes sense for 
 
 It is helpful, and highly encouraged, to also add database-level constraints where it makes sense. Candidates for database-level constraints are items such as: `length`, `null: false` and `uniq: true`. If a uniqueness validation is needed on a field/attribute **ALWAYS** add a unique index on the database to protect against race conditions within your app instances. See "Concurrency and Integrity" section of http://api.rubyonrails.org/classes/ActiveRecord/Validations/ClassMethods.html#method-i-validates_uniqueness_of
 
+`#WIP`
+
+If creating a `has_one` relationship, it is encourage to add a unique index for the `foreign_key` on the has_one model as it is quite common for more than one record to accidentally get into the db....
+
 ## Controllers
 
 ###### Controller File Structure
