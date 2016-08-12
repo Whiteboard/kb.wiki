@@ -10,6 +10,20 @@ This puts a trace of all of the called files in a comment. Place in the header.p
 }   
 ```
 
+### Dev environment setup for El Capitan - last used quickly and successfully 08/09/2016:
+
+- http://codepen.io/rafhun/post/setting-up-a-devenv-on-a-mac
+
+Follow the guide from the beginning basically to a T, customizing things to your taste.
+The only modifications/additions to the guide I (Nick Davidson) made were:
+
+- After installing mysql with Homebrew, I got an error. To fix, I ran these two commands:
+  - `sudo chown -R _mysql:mysql /usr/local/var/mysql`
+  - `sudo mysql.server start`
+- After installing phpmyadmin as instructed, I moved the contents of `/usr/local/Cellar/phpmyadmin/4.6.3/share/phpmyadmin/` into `/www/sites/phpmyadmin/wwwroot/` so that I can access phpmyadmin at phpmyadmin.dev.
+
+## Previous/possibly helpful guides to set up dev environments:
+
 ### DNSMasq Setup for OS X:
 
 - http://passingcuriosity.com/2013/dnsmasq-dev-osx/
